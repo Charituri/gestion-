@@ -219,7 +219,7 @@ main{min-width:0;display:grid;gap:16px;align-content:start}
 const SB_URL = "https://znnhnunblrkmlpxxlogi.supabase.co";
 const SB_KEY = "sb_publishable_MS08MJL3xpwxJRKduDY9Zg_oIyzddGt";
 const TZ = "Africa/Lubumbashi";
-const ROLES = {directeur:"Directeur", exploitation:"Responsable d'exploitation", reception:"Réception", stock:"Stock", boucher:"Boucher", livreur:"Livreur", comptable:"Comptable", caissier:"Caissier", commercial:"Commercial"};
+const ROLES = {directeur:"Directeur", exploitation:"Responsable d'exploitation", reception:"Réception", stock:"Stock", boucher:"Boucher", livreur:"Livreur", comptable:"Comptable", caissier:"Caissier", marketing:"Marketing", commercial:"Commercial"};
 const ROLE_ORDER = Object.keys(ROLES);
 const rl = r => t(ROLES[r] || r);
 const PAIEMENTS = ["Cash","Mobile Money","Banque","Crédit"];
@@ -1422,6 +1422,10 @@ const PAIEMENTS = ["Cash","Mobile Money","Banque","Crédit"];
 (function(){const X = {"en": {"Saisissez d'abord le taux du dollar (Finances → Caisse) pour enregistrer en dollars.": "Enter the dollar rate first (Finances → Cash desk) to record in dollars.", "Enregistrer le nouveau taux": "Save the new rate", "Ce taux reste valable jusqu'à ce que vous le changiez.": "This rate stays valid until you change it.", "en vigueur depuis le": "in force since"}, "sw": {"Saisissez d'abord le taux du dollar (Finances → Caisse) pour enregistrer en dollars.": "Weka kwanza kiwango cha dola (Fedha → Sanduku la fedha) ili kurekodi kwa dola.", "Enregistrer le nouveau taux": "Hifadhi kiwango kipya", "Ce taux reste valable jusqu'à ce que vous le changiez.": "Kiwango hiki kinabaki halali hadi utakapokibadilisha.", "en vigueur depuis le": "kinatumika tangu"}, "ln": {"Saisissez d'abord le taux du dollar (Finances → Caisse) pour enregistrer en dollars.": "Tya liboso taux ya dolare (Mbongo → Caisse) mpo na kokoma na dolare.", "Enregistrer le nouveau taux": "Bomba taux ya sika", "Ce taux reste valable jusqu'à ce que vous le changiez.": "Taux oyo ekoumela kino okobongola yango.", "en vigueur depuis le": "ezali na mokolo uta"}}; Object.keys(X).forEach(l => { if (!LANG[l]) return; Object.keys(X[l]).forEach(k => { if (!(k in LANG[l])) LANG[l][k] = X[l][k]; }); }); })();
 
 (function(){const X = {"en": {"À livrer": "To deliver", "Commandes transmises par la Réception : choisissez le livreur.": "Orders passed on by Reception: choose the delivery person.", "Aucune commande transmise pour le moment.": "No order passed on for now.", "Transmettre au Stock": "Pass on to Stock", "Transmise au Stock : le service du Stock choisira le livreur.": "Passed on to Stock: the Stock team will choose the delivery person.", "Reprendre la commande (annuler la transmission)": "Take the order back (cancel the transfer)", "Commande transmise au Stock": "Order passed on to Stock", "Transmission annulée": "Transfer cancelled", "Commande confiée au livreur": "Order handed to the delivery person", "Aucun livreur actif pour le moment.": "No active delivery person for now.", "Transmise au Stock": "Passed on to Stock", "Transmission au Stock annulée": "Transfer to Stock cancelled"}, "sw": {"À livrer": "Za kupeleka", "Commandes transmises par la Réception : choisissez le livreur.": "Maagizo yaliyotumwa na Mapokezi: chagua mpelekaji.", "Aucune commande transmise pour le moment.": "Hakuna agizo lililotumwa kwa sasa.", "Transmettre au Stock": "Tuma kwa Hifadhi", "Transmise au Stock : le service du Stock choisira le livreur.": "Imetumwa kwa Hifadhi: huduma ya Hifadhi itachagua mpelekaji.", "Reprendre la commande (annuler la transmission)": "Rudisha agizo (ghairi kutuma)", "Commande transmise au Stock": "Agizo limetumwa kwa Hifadhi", "Transmission annulée": "Kutuma kumeghairiwa", "Commande confiée au livreur": "Agizo limekabidhiwa mpelekaji", "Aucun livreur actif pour le moment.": "Hakuna mpelekaji anayefanya kazi kwa sasa.", "Transmise au Stock": "Imetumwa kwa Hifadhi", "Transmission au Stock annulée": "Kutuma kwa Hifadhi kumeghairiwa"}, "ln": {"À livrer": "Ya kopesa", "Commandes transmises par la Réception : choisissez le livreur.": "Ba commande ebongisami na Réception : pona livreur.", "Aucune commande transmise pour le moment.": "Commande moko te etindami sikoyo.", "Transmettre au Stock": "Tinda na Stock", "Transmise au Stock : le service du Stock choisira le livreur.": "Etindami na Stock : service ya Stock ekopona livreur.", "Reprendre la commande (annuler la transmission)": "Zwa lisusu commande (longola botindi)", "Commande transmise au Stock": "Commande etindami na Stock", "Transmission annulée": "Botindi elongolami", "Commande confiée au livreur": "Commande epesami na livreur", "Aucun livreur actif pour le moment.": "Livreur moko te azali sikoyo.", "Transmise au Stock": "Etindami na Stock", "Transmission au Stock annulée": "Botindi na Stock elongolami"}}; Object.keys(X).forEach(l => { if (!LANG[l]) return; Object.keys(X[l]).forEach(k => { if (!(k in LANG[l])) LANG[l][k] = X[l][k]; }); }); })();
+
+(function(){const X = {"en": {"Version": "Version", "Version de l'application": "App version", "Vérifier la mise à jour": "Check for updates", "Mettre à jour maintenant": "Update now", "Une nouvelle version est disponible :": "A new version is available:", "Votre application est à jour.": "Your app is up to date.", "Impossible de vérifier la version.": "Unable to check the version."}, "sw": {"Version": "Toleo", "Version de l'application": "Toleo la programu", "Vérifier la mise à jour": "Angalia masasisho", "Mettre à jour maintenant": "Sasisha sasa", "Une nouvelle version est disponible :": "Toleo jipya linapatikana:", "Votre application est à jour.": "Programu yako imesasishwa.", "Impossible de vérifier la version.": "Imeshindikana kuangalia toleo."}, "ln": {"Version": "Version", "Version de l'application": "Version ya application", "Vérifier la mise à jour": "Tala soki ezali na mise à jour", "Mettre à jour maintenant": "Bongisa sikoyo", "Une nouvelle version est disponible :": "Version ya sika ezali :", "Votre application est à jour.": "Application na yo ebongisami.", "Impossible de vérifier la version.": "Tokoki te kotala version."}}; Object.keys(X).forEach(l => { if (!LANG[l]) return; Object.keys(X[l]).forEach(k => { if (!(k in LANG[l])) LANG[l][k] = X[l][k]; }); }); })();
+
+(function(){const X = {"en": {"Marketing": "Marketing", "Actions marketing": "Marketing actions", "Programmer une action": "Schedule an action", "Modifier l'action": "Edit the action", "Titre": "Title", "Type": "Type", "Date prévue": "Planned date", "Budget (FC)": "Budget (FC)", "Note": "Note", "Résultat obtenu": "Result obtained", "Résultat": "Result", "Validée par": "Validated by", "Affiche / panneau": "Poster / billboard", "Radio": "Radio", "WhatsApp": "WhatsApp", "Réseaux sociaux": "Social media", "Promotion / offre": "Promotion / offer", "Événement": "Event", "Hôtels et institutions": "Hotels and institutions", "Autre": "Other", "Prévue": "Planned", "En cours": "In progress", "Faite": "Done", "Validée": "Validated", "Toutes": "All", "En retard": "Late", "Aujourd'hui": "Today", "À venir": "Upcoming", "Terminées": "Completed", "Démarrer": "Start", "Marquer comme faite": "Mark as done", "Valider l'opération": "Validate the operation", "Indiquez le titre de l'action.": "Enter the action title.", "Action enregistrée": "Action saved", "Aucune action dans cette liste.": "No action in this list.", "Voir le stock": "View stock", "Afficher": "Show", "Statut": "Status"}, "sw": {"Marketing": "Masoko", "Actions marketing": "Shughuli za masoko", "Programmer une action": "Panga shughuli", "Modifier l'action": "Hariri shughuli", "Titre": "Kichwa", "Type": "Aina", "Date prévue": "Tarehe iliyopangwa", "Budget (FC)": "Bajeti (FC)", "Note": "Dokezo", "Résultat obtenu": "Matokeo yaliyopatikana", "Résultat": "Matokeo", "Validée par": "Imethibitishwa na", "Affiche / panneau": "Bango / ubao", "Radio": "Redio", "WhatsApp": "WhatsApp", "Réseaux sociaux": "Mitandao ya kijamii", "Promotion / offre": "Promosheni / ofa", "Événement": "Tukio", "Hôtels et institutions": "Hoteli na taasisi", "Autre": "Nyingine", "Prévue": "Imepangwa", "En cours": "Inaendelea", "Faite": "Imefanyika", "Validée": "Imethibitishwa", "Toutes": "Zote", "En retard": "Imechelewa", "Aujourd'hui": "Leo", "À venir": "Zijazo", "Terminées": "Zilizokamilika", "Démarrer": "Anza", "Marquer comme faite": "Weka alama kuwa imefanyika", "Valider l'opération": "Thibitisha shughuli", "Indiquez le titre de l'action.": "Weka kichwa cha shughuli.", "Action enregistrée": "Shughuli imehifadhiwa", "Aucune action dans cette liste.": "Hakuna shughuli kwenye orodha hii.", "Voir le stock": "Tazama hifadhi", "Afficher": "Onyesha", "Statut": "Hali"}, "ln": {"Marketing": "Marketing", "Actions marketing": "Misala ya marketing", "Programmer une action": "Bongisa misala", "Modifier l'action": "Bongola misala", "Titre": "Titre", "Type": "Lolenge", "Date prévue": "Mokolo ya plan", "Budget (FC)": "Budget (FC)", "Note": "Note", "Résultat obtenu": "Résultat ezwami", "Résultat": "Résultat", "Validée par": "Ekondolami na", "Affiche / panneau": "Affiche / panneau", "Radio": "Radio", "WhatsApp": "WhatsApp", "Réseaux sociaux": "Ba réseaux sociaux", "Promotion / offre": "Promotion / offre", "Événement": "Likambo", "Hôtels et institutions": "Ba hôtels mpe ba institutions", "Autre": "Mosusu", "Prévue": "Eplanami", "En cours": "Ezali kokende", "Faite": "Esalami", "Validée": "Ekondolami", "Toutes": "Nyonso", "En retard": "Ekeyi nsima", "Aujourd'hui": "Lelo", "À venir": "Ezali koya", "Terminées": "Esilisami", "Démarrer": "Banda", "Marquer comme faite": "Tia elembo « esalami »", "Valider l'opération": "Kondola misala", "Indiquez le titre de l'action.": "Tya titre ya misala.", "Action enregistrée": "Misala ebombami", "Aucune action dans cette liste.": "Misala moko te na liste oyo.", "Voir le stock": "Tala stock", "Afficher": "Komonisa", "Statut": "Lolenge"}}; Object.keys(X).forEach(l => { if (!LANG[l]) return; Object.keys(X[l]).forEach(k => { if (!(k in LANG[l])) LANG[l][k] = X[l][k]; }); }); })();
 const LANGS = [["fr", "Français"], ["en", "English"], ["sw", "Kiswahili"], ["ln", "Lingala"], ["sb", "Swahili du Congo"]];
 const LOC = {fr: "fr-FR", en: "en-GB", sw: "sw", ln: "fr-FR", sb: "sw"};
 const t = s => ((LANG[S.lang] || {})[s]) || s;
@@ -1453,10 +1457,12 @@ function toast(m, ms) { if (typeof S !== "undefined" && S.qAt && Date.now() - S.
 const S = {
   lang: ls.get("chg_lang", "fr"), sess: ls.get("chg_sess", null), prof: null, tab: "cmd", detail: null, authView: "login", authMsg: null,
   cmds: [], seen: null, filter: null, lignes: {}, livreurs: [], produits: [], clients: [], tarifs: [], team: [], te: {},
-  nc: null, queue: ls.get("chg_q", []), qfail: ls.get("chg_qf", []), to: {r: 15000, w: 30000}, qAt: 0, qMsg: "", recovery: null, af: {nm:"",em:"",pw:"",cd:""}, code: null, busy: false, online: navigator.onLine, pickLiv: "", fraisIn: "", cancelAsk: false, q: "", trash: [], trashAsk: null, hist: {}, installEvt: null, params: {}, prodAll: [], pOpen: null, pe: {}, pNew: false, pn: {}, tre: {}, trn: {poids_max: "", frais: ""}, delAsk: null, stockP: [], stockR: [], ssub: "etat", cj: new Date().toLocaleDateString("sv-SE", {timeZone: "Africa/Lubumbashi"}), cs: [], cc: [], cl: [], tj: {}, tj_in: "", fa: [], fm: [], ff: {}, fe: null, ab: {a: {}, m: {}}, fnewAsk: false, fourn: [], sOpen: null, se: {}, fo: {nom: "", telephone: "", quartier: "", produits: ""},
+  nc: null, queue: ls.get("chg_q", []), qfail: ls.get("chg_qf", []), to: {r: 15000, w: 30000}, qAt: 0, qMsg: "", recovery: null, af: {nm:"",em:"",pw:"",cd:""}, code: null, busy: false, online: navigator.onLine, pickLiv: "", fraisIn: "", cancelAsk: false, q: "", trash: [], trashAsk: null, hist: {}, installEvt: null, params: {}, prodAll: [], pOpen: null, pe: {}, pNew: false, pn: {}, tre: {}, trn: {poids_max: "", frais: ""}, delAsk: null, stockP: [], stockR: [], ssub: "etat", mk: [], mkf: "Toutes", mke: null, cj: new Date().toLocaleDateString("sv-SE", {timeZone: "Africa/Lubumbashi"}), cs: [], cc: [], cl: [], tj: {}, tj_in: "", fa: [], fm: [], ff: {}, fe: null, ab: {a: {}, m: {}}, fnewAsk: false, fourn: [], sOpen: null, se: {}, fo: {nom: "", telephone: "", quartier: "", produits: ""},
   dper: 30, jday: new Date().toLocaleDateString("sv-SE", {timeZone: "Africa/Lubumbashi"}), jfin: {deps: [], mvts: [], rgs: []}, msub: "calc", mjours: 30, mar: [], lots: [], couts: {}, ce: {}, calc: {libelle: "", cout: "", devise: "USD", taux: "", poids: "", pv: "", cible: "30", pid: ""}, taux_in: "", colisR: [], cn: {}, fsub: null, fin: {}, mv: {compte: "Cash", sens: "Entrée", motif: "", montant: ""}, dp: null, rg: null
 };
 S.dp = null;
+const APP_VERSION = "2.1", APP_DATE = "28/11/2026";
+const verLine = () => `<p class="ver" style="text-align:center;color:var(--muted);font-size:12.5px;margin:14px 0 0">${t("Version")} ${APP_VERSION} · ${APP_DATE}</p>`;
 const roles = () => S.prof ? [S.prof.role].concat(S.prof.roles_extra || []) : [];
 // Le responsable d'exploitation a tous les droits du directeur, sauf ceux réservés au directeur seul (Équipe)
 const has = (...r) => { if (r.length > 1 && r.indexOf("directeur") >= 0) r = r.concat("exploitation"); return roles().some(x => r.indexOf(x) >= 0); };
@@ -1640,6 +1646,7 @@ async function loadAll() {
   if (has("directeur", "exploitation", "stock", "comptable")) jobs.push(loadStock().catch(() => {}));
   if (canFV()) jobs.push(loadFiche().catch(() => {}));
   if (has("caissier")) jobs.push(loadCaisse().catch(() => {}));
+  if (has("directeur", "marketing")) jobs.push(loadMk().catch(() => {}));
   if (canProd()) jobs.push(loadProd().catch(() => {}));
   if (has("directeur","comptable")) jobs.push(loadMar().catch(() => {}));
   if (has("directeur", "comptable", "stock")) { S.fsub = finSubs()[0][0]; S.dp = newDp(); jobs.push(loadFin().catch(() => {})); }
@@ -1809,7 +1816,7 @@ function vAuth() {
       <button class="btn pri block" ${S.busy ? "disabled" : ""}>${t("Envoyer le lien")}</button>
       <button type="button" class="link" data-a="auth" data-v="login">${t("Retour à la connexion")}</button>
     </form>`;
-  return `<div class="login">${brandHead()}${m}${body}${langPick()}</div>`;
+  return `<div class="login">${brandHead()}${m}${body}${langPick()}${verLine()}</div>`;
 }
 const sbReady = () => Object.keys(LANG.sb).length >= 30;
 function langSeg() {
@@ -1838,6 +1845,7 @@ function navItems() {
   if (has("directeur","exploitation","reception")) n.push(["new", "➕", "Nouvelle"]);
   if (canFV()) n.push(["stock", "📦", "Stock"]);
   if (has("caissier") && !has("directeur", "comptable")) n.push(["caisse", "💵", "Caisse"]);
+  if (has("directeur", "marketing")) n.push(["mk", "📣", "Marketing"]);
   if (has("directeur","comptable","stock")) n.push(["fin", "💰", has("directeur","comptable") ? "Finances" : "Achats"]);
   if (canProd()) n.push(["prod", "🏷️", "Produits"]);
   if (has("directeur","comptable")) n.push(["mar", "📈", "Marges"]);
@@ -1864,6 +1872,7 @@ function vShell() {
   let main = "";
   if (S.tab === "cmd") main = S.detail ? vDetail() : (canSeeCmd() ? vCmd() : vStock());
   else if (S.tab === "trans") main = S.detail ? vDetail() : vTrans();
+  else if (S.tab === "mk") main = vMk();
   else if (S.tab === "stock") main = vStockScreen();
   else if (S.tab === "caisse") main = vCaisseScreen();
   else if (S.tab === "fin") main = vFin();
@@ -2290,6 +2299,7 @@ function vMe() {
   <div class="card"><b>${t("Langue")}</b>${langSeg()}<small style="color:var(--muted)">${t("Mes traductions sont à vérifier par un locuteur natif.")}</small></div>
   <div class="card"><b>${t("Affichage")}</b><div class="seg">${[["auto", "Automatique"], ["light", "Clair"], ["dark", "Sombre"]].map(x => `<button data-a="theme" data-k="${x[0]}" aria-pressed="${th === x[0]}">${t(x[1])}</button>`).join("")}</div>
     ${S.installEvt ? `<button class="btn" data-a="install">📲 ${t("Installer l'application")}</button>` : `<small style="color:var(--muted)">${t("Pour l'installer : menu du navigateur → « Ajouter à l'écran d'accueil » ou « Installer l'application ».")}</small>`}</div>
+  <div class="card"><b>${t("Version de l'application")}</b><div class="dl"><div><span>${t("Version")}</span><span>${APP_VERSION} · ${APP_DATE}</span></div></div>${S.verMsg ? `<small style="color:var(--muted)">${e(S.verMsg)}</small>` : ""}<div class="acts"><button class="btn" data-a="vercheck">${t("Vérifier la mise à jour")}</button>${S.verNew ? `<button class="btn pri" data-a="verupd">${t("Mettre à jour maintenant")}</button>` : ""}</div></div>
   <button class="btn block" data-a="logout">${t("Se déconnecter")}</button>`;
 }
 function applyTheme() { const th = ls.get("chg_theme", "auto"); if (th === "auto") document.documentElement.removeAttribute("data-theme"); else document.documentElement.setAttribute("data-theme", th); }
@@ -2359,6 +2369,37 @@ function vStockOld() {
   ${has("directeur", "stock") ? `<div class="card mem"><b>${t("Nouveau fournisseur")}</b>${fld("Nom", "fo.nom", S.fo.nom)}<div class="two">${fld("Téléphone", "fo.telephone", S.fo.telephone, {im: "tel"})}${fld("Quartier", "fo.quartier", S.fo.quartier)}</div>${fld("Produits fournis", "fo.produits", S.fo.produits)}<button class="btn pri" data-a="foadd">${t("Ajouter")}</button></div>` : ""}` : ""}`;
 }
 
+
+/* ================= Marketing : actions programmées et validées ================= */
+const MK_TYPES = ["Affiche / panneau", "Radio", "WhatsApp", "Réseaux sociaux", "Promotion / offre", "Événement", "Hôtels et institutions", "Autre"];
+const MK_ST = ["Prévue", "En cours", "Faite", "Validée"];
+const mkLate = a => a.date_prevue < todayK() && a.statut !== "Faite" && a.statut !== "Validée";
+async function loadMk() { S.mk = (await rest("actions_marketing?select=*&order=date_prevue.asc,id.asc&limit=500")) || []; }
+function mkCard(a) {
+  const nx = a.statut === "Prévue" ? "Démarrer" : a.statut === "En cours" ? "Marquer comme faite" : a.statut === "Faite" ? "Valider l'opération" : "";
+  const pill = mkLate(a) ? `<span class="pill" style="background:var(--bad-soft);color:var(--bad)">${t("En retard")}</span>` : `<span class="pill" ${a.statut === "Validée" ? 'style="background:var(--good-soft);color:var(--good)"' : ""}>${a.statut === "Validée" ? "✔ " : ""}${t(a.statut)}</span>`;
+  return `<div class="card mem"><div class="row"><div><b>${e(a.titre)}</b><br><small>${t(a.type)} · ${a.date_prevue === todayK() ? t("Aujourd'hui") : e(fdate(a.date_prevue))}${Number(a.budget) ? " · " + fc(a.budget) : ""}</small></div>${pill}</div>${a.note ? `<small>📝 ${e(a.note)}</small><br>` : ""}${a.resultat ? `<small>✅ ${t("Résultat")} : ${e(a.resultat)}</small><br>` : ""}${a.valide_par_nom ? `<small>${t("Validée par")} ${e(a.valide_par_nom)}</small>` : ""}<div class="acts">${nx ? `<button class="btn ${a.statut === "Faite" ? "good" : "pri"}" data-a="mknx" data-id="${a.id}">${t(nx)}</button>` : ""}${a.statut !== "Validée" ? `<button class="btn" data-a="mked" data-id="${a.id}">${t("Modifier")}</button>` : ""}</div></div>`;
+}
+function vMk() {
+  if (S.mke) {
+    const X = S.mke;
+    return `<div class="h"><h2>${X.id ? t("Modifier l'action") : t("Programmer une action")}</h2></div><div class="card mem">${fld("Titre", "mke.titre", X.titre)}<div class="two">${sel("Type", "mke.type", X.type, MK_TYPES)}${fld("Date prévue", "mke.date", X.date, {type: "date"})}</div>${fld("Budget (FC)", "mke.budget", X.budget, {im: "numeric"})}<div class="field"><label for="mkn">${t("Note")}</label><textarea id="mkn" data-m="mke.note">${e(X.note)}</textarea></div>${X.st === "En cours" || X.st === "Faite" ? fld("Résultat obtenu", "mke.res", X.res) : ""}<button class="btn pri block" data-a="mksave">${t("Enregistrer")}</button><button class="btn block" data-a="mkcancel">${t("Annuler")}</button></div>`;
+  }
+  const L = S.mk || [], f = S.mkf || "Toutes", n = k => L.filter(a => k === "En retard" ? mkLate(a) : a.statut === k).length;
+  const sh = L.filter(a => f === "Toutes" ? true : f === "En retard" ? mkLate(a) : a.statut === f);
+  const grp = [["En retard", a => mkLate(a)], ["Aujourd'hui", a => !mkLate(a) && a.date_prevue === todayK()], ["À venir", a => !mkLate(a) && a.date_prevue > todayK()], ["Terminées", a => !mkLate(a) && a.date_prevue < todayK()]];
+  return `<div class="h"><h2>${t("Marketing")}</h2><p>${MK_ST.map(k => t(k) + " " + n(k)).join(" · ")} · ${t("En retard")} ${n("En retard")}</p></div>
+  <div class="acts"><button class="btn pri" data-a="mknew">+ ${t("Programmer une action")}</button></div>
+  <div class="acts"><button class="btn" data-a="mkpdf">📄 PDF</button><button class="btn" data-a="mkxls">📊 Excel</button><button class="btn" data-a="tab" data-k="stock">📦 ${t("Voir le stock")}</button></div>
+  ${sel("Afficher", "mkf", f, ["Toutes", "En retard"].concat(MK_ST))}
+  ${sh.length ? grp.map(g => { const r = sh.filter(g[1]); return r.length ? `<h3>${t(g[0])}</h3><div class="list">${r.map(mkCard).join("")}</div>` : ""; }).join("") : `<div class="empty">${t("Aucune action dans cette liste.")}</div>`}`;
+}
+function mkReport() {
+  const L = (S.mk || []).filter(a => S.mkf === "Toutes" ? true : S.mkf === "En retard" ? mkLate(a) : a.statut === S.mkf);
+  return {titre: t("Actions marketing"), sous: S.prof.nom + " · " + fdate(todayK()), nom: "Actions-marketing_" + todayK(),
+    kpis: MK_ST.map(k => [k, (S.mk || []).filter(a => a.statut === k).length]).concat([["En retard", (S.mk || []).filter(mkLate).length]]),
+    sections: [{titre: "Actions", head: ["Date", "Type", "Action", "Statut", "Budget (FC)", "Résultat"], rows: L.map(a => [a.date_prevue, a.type, a.titre, mkLate(a) ? "En retard" : a.statut, Number(a.budget) || "", a.resultat || ""]), right: [4]}]};
+}
 
 /* ================= Stock : commandes transmises par la Réception ================= */
 function vTrans() {
@@ -2444,7 +2485,7 @@ function caisseReport() {
 }
 
 /* ================= État de stock (fiche) : animaux vivants + viandes abattues non livrées ================= */
-const canFV = () => has("directeur", "stock", "reception", "boucher", "commercial", "comptable");
+const canFV = () => has("directeur", "stock", "reception", "boucher", "commercial", "comptable", "marketing");
 const canAb = () => has("directeur", "stock", "boucher");
 const fq = v => Number(v || 0).toLocaleString("fr-FR");
 const feA = r => num(r.stock_initial) + num(r.entrees) - num(r.abattus) - num(r.ventes_pertes);
@@ -2943,6 +2984,37 @@ const A2 = {
     if (!liv) return toast(t("Choisissez un livreur."));
     await guard(async () => { await rpc("confier_au_livreur", {p_id: id, p_livreur: liv}); S.pickLiv = ""; await loadCmd(); S.detail = null; toast(t("Commande confiée au livreur")); }); render();
   },
+  async vercheck() {
+    await guard(async () => {
+      const r = await fetch(location.pathname + "?v=" + Date.now(), {cache: "no-store"}), tx = await r.text(), m = tx.match(/APP_VERSION = "(\d[^"]*)"/);
+      S.verNew = !!(m && m[1] !== APP_VERSION);
+      S.verMsg = m ? (S.verNew ? t("Une nouvelle version est disponible :") + " " + m[1] : t("Votre application est à jour.")) : t("Impossible de vérifier la version.");
+    }); render();
+  },
+  async verupd() {
+    try { const rs = await navigator.serviceWorker.getRegistrations(); await Promise.all(rs.map(r => r.update())); const ks = await caches.keys(); await Promise.all(ks.map(k => caches.delete(k))); } catch (_) {}
+    location.reload();
+  },
+  mknew() { S.mke = {id: 0, titre: "", type: MK_TYPES[0], date: todayK(), budget: "", note: "", res: "", st: "Prévue"}; render(); window.scrollTo(0, 0); },
+  mked(d) { const a = (S.mk || []).find(x => String(x.id) === String(d.id)); if (!a) return; S.mke = {id: a.id, titre: a.titre, type: a.type, date: a.date_prevue, budget: Number(a.budget) ? String(a.budget) : "", note: a.note || "", res: a.resultat || "", st: a.statut}; render(); window.scrollTo(0, 0); },
+  mkcancel() { S.mke = null; render(); },
+  async mksave() {
+    const X = S.mke; if (!X) return;
+    if (!String(X.titre).trim()) return toast(t("Indiquez le titre de l'action."));
+    const body = {titre: String(X.titre).trim(), type: X.type, date_prevue: X.date || todayK(), budget: num(X.budget), note: String(X.note || "").trim() || null, resultat: String(X.res || "").trim() || null};
+    await guard(async () => {
+      if (X.id) await rest("actions_marketing?id=eq." + X.id, {method: "PATCH", headers: {Prefer: "return=minimal"}, body});
+      else await rest("actions_marketing", {method: "POST", headers: {Prefer: "return=minimal"}, body});
+      S.mke = null; await loadMk(); toast(t("Action enregistrée"));
+    }); render();
+  },
+  async mknx(d) {
+    const a = (S.mk || []).find(x => String(x.id) === String(d.id)); if (!a) return;
+    const nx = MK_ST[MK_ST.indexOf(a.statut) + 1]; if (!nx) return;
+    await guard(async () => { await rest("actions_marketing?id=eq." + a.id, {method: "PATCH", headers: {Prefer: "return=minimal"}, body: {statut: nx}}); await loadMk(); toast(t("Statut") + " : " + t(nx)); }); render();
+  },
+  mkpdf() { reportPrint(mkReport()); },
+  mkxls() { reportXlsx(mkReport()); },
   async ctoday() { S.cj = todayK(); guard(loadCaisse).then(render); },
   async tjsave() { await guard(async () => { const v = num(S.tj_in); if (v <= 0) return toast(t("Taux invalide.")); const dj = S.cj || todayK(); await rpc("fixer_taux_jour", {p_jour: dj, p_taux: v}); if (dj === todayK()) S.params.taux_usd = String(v); S.tj_in = ""; await loadCaisse(); toast(t("Taux enregistré : dollars mis à jour")); }); render(); },
   cpdf() { reportPrint(caisseReport()); },
@@ -3040,6 +3112,7 @@ document.addEventListener("change", ev => {
   const mm = m.match(/^nc\.lines\.(\d+)\.pid$/);
   if (mm) { S.nc.lines[+mm[1]].prix = ""; render(); }
   else if (/^te\./.test(m)) render();
+  else if (m === "mkf") render();
   else if (/^ce\.lines\.\d+\.pid$/.test(m)) { const i = +m.split(".")[2], p = S.produits.find(x => String(x.id) === String(S.ce.lines[i].pid)); if (p) S.ce.lines[i].prix = p.prix_min == null ? "" : String(p.prix_min); render(); }
   else if (/^fe\./.test(m)) { const mi = m.match(/^fe\.me\.(\d+)\.unite$/); if (mi) { const r = S.fe.me[+mi[1]]; if (r.unite === "pièce" && !r.calibre) r.calibre = "Cat. 1"; render(); } else feCalc(); }
   else if (/^calc\./.test(m)) { if (m === "calc.devise" || m === "calc.pid") render(); else if ($("#calcres")) $("#calcres").innerHTML = calcRes(); }
@@ -3085,6 +3158,7 @@ document.addEventListener("click", async ev => {
       if (d.k === "stock") { if (has("directeur", "stock", "comptable")) loadStock().then(render).catch(er => toast(er.message)); if (canFV()) loadFiche().then(render).catch(er => toast(er.message)); }
       if (d.k === "caisse") loadCaisse().then(render).catch(er => toast(er.message));
       if (d.k === "trans") loadCmd().then(render).catch(er => toast(er.message));
+      if (d.k === "mk") loadMk().then(render).catch(er => toast(er.message));
       if (d.k === "fin") { if (!S.fsub || !finSubs().some(x => x[0] === S.fsub)) S.fsub = finSubs()[0][0]; if (!S.dp) S.dp = newDp(); loadFin().then(render).catch(er => toast(er.message)); }
       render(); window.scrollTo(0, 0); break;
     case "filt": S.filter = d.k; S.trashAsk = null; S.sel = {}; S.selAsk = null; S.selOn = false; render(); if (d.k === "corbeille") { await loadTrash(); render(); } break;
