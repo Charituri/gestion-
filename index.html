@@ -1435,6 +1435,7 @@ const PAIEMENTS = ["Cash","Mobile Money","Banque","Crédit"];
 (function(){const X = {"en": {"Accueil": "Home", "Bonjour": "Hello", "À ne pas oublier": "Don't forget", "Rien d'urgent pour le moment.": "Nothing urgent for now.", "Événement : date passée": "Event: date passed", "Marquez-le exécuté ou annulé": "Mark it as done or cancelled", "commande reçue à prendre en charge": "order received to take over", "commandes reçues à prendre en charge": "orders received to take over", "commande prête à confier (livreur ou Stock)": "order ready to hand over (delivery or Stock)", "commandes prêtes à confier (livreur ou Stock)": "orders ready to hand over (delivery or Stock)", "commande transmise par la Réception": "order passed on by Reception", "commandes transmises par la Réception": "orders passed on by Reception", "commande à livrer": "order to deliver", "commandes à livrer": "orders to deliver", "commande livrée non payée": "delivered order not paid", "commandes livrées non payées": "delivered orders not paid", "action marketing en retard": "marketing action late", "actions marketing en retard": "marketing actions late", "Stock bas :": "Low stock:", "En caisse (espèces) :": "In the cash desk (cash):", "Ouvrir les commandes": "Open the orders", "Choisir le livreur": "Choose the delivery person", "Voir les impayés": "See unpaid orders", "Voir les actions": "See the actions", "Ouvrir mes livraisons": "Open my deliveries", "Voir la situation du jour": "See the daily position", "Reçues": "Received", "Prêtes": "Ready", "Mes livraisons": "My deliveries", "Transmises au Stock": "Passed on to Stock", "Impayés": "Unpaid", "Raccourcis": "Shortcuts", "Nouvelle commande": "New order", "Aucun événement dans les 7 prochains jours.": "No event in the next 7 days."}, "sw": {"Accueil": "Nyumbani", "Bonjour": "Habari", "À ne pas oublier": "Usisahau", "Rien d'urgent pour le moment.": "Hakuna kitu cha dharura kwa sasa.", "Événement : date passée": "Tukio: tarehe imepita", "Marquez-le exécuté ou annulé": "Liweke alama limefanyika au limeghairiwa", "commande reçue à prendre en charge": "agizo lililopokelewa la kuchukua", "commandes reçues à prendre en charge": "maagizo yaliyopokelewa ya kuchukua", "commande prête à confier (livreur ou Stock)": "agizo tayari la kukabidhi (mpelekaji au Hifadhi)", "commandes prêtes à confier (livreur ou Stock)": "maagizo tayari ya kukabidhi (mpelekaji au Hifadhi)", "commande transmise par la Réception": "agizo lililotumwa na Mapokezi", "commandes transmises par la Réception": "maagizo yaliyotumwa na Mapokezi", "commande à livrer": "agizo la kupeleka", "commandes à livrer": "maagizo ya kupeleka", "commande livrée non payée": "agizo lililopelekwa halijalipwa", "commandes livrées non payées": "maagizo yaliyopelekwa hayajalipwa", "action marketing en retard": "shughuli ya masoko imechelewa", "actions marketing en retard": "shughuli za masoko zimechelewa", "Stock bas :": "Hifadhi ndogo:", "En caisse (espèces) :": "Kwenye sanduku (fedha taslimu):", "Ouvrir les commandes": "Fungua maagizo", "Choisir le livreur": "Chagua mpelekaji", "Voir les impayés": "Tazama ambazo hazijalipwa", "Voir les actions": "Tazama shughuli", "Ouvrir mes livraisons": "Fungua uwasilishaji wangu", "Voir la situation du jour": "Tazama hali ya siku", "Reçues": "Zilizopokelewa", "Prêtes": "Tayari", "Mes livraisons": "Uwasilishaji wangu", "Transmises au Stock": "Zilizotumwa kwa Hifadhi", "Impayés": "Hazijalipwa", "Raccourcis": "Njia za mkato", "Nouvelle commande": "Agizo jipya", "Aucun événement dans les 7 prochains jours.": "Hakuna tukio katika siku 7 zijazo."}, "ln": {"Accueil": "Ndako", "Bonjour": "Mbote", "À ne pas oublier": "Kobosana te", "Rien d'urgent pour le moment.": "Eloko ya mbangu ezali te sikoyo.", "Événement : date passée": "Likambo : mokolo eleki", "Marquez-le exécuté ou annulé": "Tia yango elembo « esalami » to « elongolami »", "commande reçue à prendre en charge": "commande ezwami ya kozwa", "commandes reçues à prendre en charge": "ba commande ezwami ya kozwa", "commande prête à confier (livreur ou Stock)": "commande ebongisami ya kopesa (livreur to Stock)", "commandes prêtes à confier (livreur ou Stock)": "ba commande ebongisami ya kopesa (livreur to Stock)", "commande transmise par la Réception": "commande etindami na Réception", "commandes transmises par la Réception": "ba commande etindami na Réception", "commande à livrer": "commande ya kopesa", "commandes à livrer": "ba commande ya kopesa", "commande livrée non payée": "commande epesami futami te", "commandes livrées non payées": "ba commande epesami futami te", "action marketing en retard": "misala ya marketing ekeyi nsima", "actions marketing en retard": "misala ya marketing ekeyi nsima", "Stock bas :": "Stock ezali moke :", "En caisse (espèces) :": "Na caisse (mbongo ya maboko) :", "Ouvrir les commandes": "Fungola ba commande", "Choisir le livreur": "Pona livreur", "Voir les impayés": "Tala oyo efutami te", "Voir les actions": "Tala misala", "Ouvrir mes livraisons": "Fungola ba livraison na ngai", "Voir la situation du jour": "Tala lolenge ya mokolo", "Reçues": "Ezwami", "Prêtes": "Ebongisami", "Mes livraisons": "Ba livraison na ngai", "Transmises au Stock": "Etindami na Stock", "Impayés": "Efutami te", "Raccourcis": "Ba raccourci", "Nouvelle commande": "Commande ya sika", "Aucun événement dans les 7 prochains jours.": "Likambo moko te na mikolo 7 ekoya."}}; Object.keys(X).forEach(l => { if (!LANG[l]) return; Object.keys(X[l]).forEach(k => { if (!(k in LANG[l])) LANG[l][k] = X[l][k]; }); }); })();
 
 (function(){const X = {"en": {"Bétail": "Livestock", "Vétérinaire": "Veterinarian", "Santé du bétail": "Livestock health", "animal malade": "sick animal", "animaux malades": "sick animals", "Voir le bétail": "See the livestock", "en bonne santé": "healthy", "malade": "sick", "malades": "sick", "vacciné": "vaccinated", "vaccinés": "vaccinated", "Les catégories ne correspondent plus à l'effectif : mettez à jour.": "The categories no longer match the headcount: please update.", "Mise à jour de la santé et de l'effectif": "Update of health and headcount", "Effectif total actuel": "Current total headcount", "Le stock des animaux vivants est mis à jour automatiquement.": "The live animals stock is updated automatically.", "Effectif": "Headcount", "Malades": "Sick", "Vaccinés": "Vaccinated", "Dernier vaccin": "Last vaccine", "Note / traitement": "Note / treatment", "Mettre à jour": "Update", "Journal du vétérinaire": "Veterinarian's log", "Aucun mouvement enregistré.": "No movement recorded.", "Santé enregistrée": "Health saved", "La somme des catégories doit égaler l'effectif total.": "The sum of the categories must equal the total headcount.", "Vaches": "Cows", "Taureaux": "Bulls", "Bœufs": "Oxen", "Génisses": "Heifers", "Veaux": "Calves", "Animaux vivants": "Live animals", "Compte géré par le Directeur.": "Account managed by the Director.", "Seul le Directeur peut donner le poste de directeur.": "Only the Director can give the director role."}, "sw": {"Bétail": "Mifugo", "Vétérinaire": "Daktari wa mifugo", "Santé du bétail": "Afya ya mifugo", "animal malade": "mnyama mgonjwa", "animaux malades": "wanyama wagonjwa", "Voir le bétail": "Tazama mifugo", "en bonne santé": "wenye afya", "malade": "mgonjwa", "malades": "wagonjwa", "vacciné": "aliyechanjwa", "vaccinés": "waliochanjwa", "Les catégories ne correspondent plus à l'effectif : mettez à jour.": "Makundi hayalingani tena na idadi: tafadhali sasisha.", "Mise à jour de la santé et de l'effectif": "Sasisho la afya na idadi", "Effectif total actuel": "Idadi ya jumla ya sasa", "Le stock des animaux vivants est mis à jour automatiquement.": "Hifadhi ya wanyama hai husasishwa kiotomatiki.", "Effectif": "Idadi", "Malades": "Wagonjwa", "Vaccinés": "Waliochanjwa", "Dernier vaccin": "Chanjo ya mwisho", "Note / traitement": "Dokezo / matibabu", "Mettre à jour": "Sasisha", "Journal du vétérinaire": "Daftari la daktari wa mifugo", "Aucun mouvement enregistré.": "Hakuna harakati iliyorekodiwa.", "Santé enregistrée": "Afya imehifadhiwa", "La somme des catégories doit égaler l'effectif total.": "Jumla ya makundi lazima iwe sawa na idadi ya jumla.", "Vaches": "Ng'ombe jike", "Taureaux": "Ng'ombe dume", "Bœufs": "Maksai", "Génisses": "Mitamba", "Veaux": "Ndama", "Animaux vivants": "Wanyama hai", "Compte géré par le Directeur.": "Akaunti inasimamiwa na Mkurugenzi.", "Seul le Directeur peut donner le poste de directeur.": "Mkurugenzi pekee ndiye anaweza kutoa wadhifa wa mkurugenzi."}, "ln": {"Bétail": "Bibwele", "Vétérinaire": "Monganga ya banyama", "Santé du bétail": "Lobiko ya bibwele", "animal malade": "nyama ya maladi", "animaux malades": "banyama ya maladi", "Voir le bétail": "Tala bibwele", "en bonne santé": "na lobiko malamu", "malade": "maladi", "malades": "ba maladi", "vacciné": "avaksiné", "vaccinés": "ba vaksiné", "Les catégories ne correspondent plus à l'effectif : mettez à jour.": "Ba catégorie ekokani lisusu na motango te : bongisa.", "Mise à jour de la santé et de l'effectif": "Bobongisi ya lobiko mpe motango", "Effectif total actuel": "Motango ya nyonso sikoyo", "Le stock des animaux vivants est mis à jour automatiquement.": "Stock ya banyama ya bomoi ebongisami automatiquement.", "Effectif": "Motango", "Malades": "Ba maladi", "Vaccinés": "Ba vaksiné", "Dernier vaccin": "Vaksin ya suka", "Note / traitement": "Note / kosalisa", "Mettre à jour": "Bongisa", "Journal du vétérinaire": "Journal ya monganga ya banyama", "Aucun mouvement enregistré.": "Mouvement moko te ebombami.", "Santé enregistrée": "Lobiko ebombami", "La somme des catégories doit égaler l'effectif total.": "Total ya ba catégorie esengeli ekokana na motango ya nyonso.", "Vaches": "Ba vache", "Taureaux": "Ba taureau", "Bœufs": "Ba boeuf", "Génisses": "Ba génisse", "Veaux": "Ba veau", "Animaux vivants": "Banyama ya bomoi", "Compte géré par le Directeur.": "Compte ekambami na Directeur.", "Seul le Directeur peut donner le poste de directeur.": "Directeur kaka ye akoki kopesa mosala ya directeur."}}; Object.keys(X).forEach(l => { if (!LANG[l]) return; Object.keys(X[l]).forEach(k => { if (!(k in LANG[l])) LANG[l][k] = X[l][k]; }); }); })();
+(function(){const X = {"en": {"(sans objet)": "(no subject)", "5 pièces jointes au maximum.": "5 attachments at most.", "Aucun autre livreur actif.": "No other active delivery person.", "Aucun message.": "No messages.", "Aucune livraison ce jour-là.": "No delivery that day.", "Brouillon enregistré": "Draft saved", "Brouillons": "Drafts", "Ce sera un communiqué, affiché sur l'Accueil de tous.": "This will be an announcement, shown on everyone's home screen.", "Changer de livreur": "Change delivery person", "Choisir": "Choose", "Choisissez au moins un destinataire.": "Choose at least one recipient.", "Commandes livrées ce jour-là. Une vente à crédit compte le jour de la livraison.": "Orders delivered that day. A credit sale counts on the delivery day.", "Communiqués": "Announcements", "De": "From", "Destinataires": "Recipients", "Enregistrer en brouillon": "Save as draft", "Envoi du fichier…": "Sending the file…", "Envoyer": "Send", "Envoyés": "Sent", "Fichier ajouté": "File added", "Fichier trop gros (5 Mo au maximum).": "File too large (5 MB at most).", "Frais de livraison": "Delivery fees", "Joindre un fichier": "Attach a file", "Le fichier n'a pas pu être envoyé. Vérifiez la connexion.": "The file could not be sent. Check the connection.", "Le fichier n'a pas pu être téléchargé.": "The file could not be downloaded.", "Les messages sont effacés automatiquement après": "Messages are deleted automatically after", "Livreur actuel": "Current delivery person", "Livreur changé": "Delivery person changed", "Message": "Message", "Message envoyé": "Message sent", "Message mis à la corbeille.": "Message moved to the bin.", "Messagerie": "Messages", "Nouveau livreur": "New delivery person", "Nouveau message": "New message", "Par produit": "By product", "Payé": "Paid", "Possible tant que la commande n'est pas marquée « Livrée ».": "Possible until the order is marked “Delivered”.", "Recettes par produit": "Sales by product", "Reçus": "Inbox", "Répondre": "Reply", "Situation": "Summary", "Total des ventes du jour": "Total sales of the day", "Toute l'équipe": "The whole team", "Transférer": "Forward", "Téléchargement…": "Downloading…", "Vous": "You", "nouveau(x) message(s)": "new message(s)", "À": "To", "Écrivez un message ou joignez un fichier.": "Write a message or attach a file."}, "sw": {"(sans objet)": "(bila kichwa)", "5 pièces jointes au maximum.": "Viambatisho 5 tu.", "Aucun autre livreur actif.": "Hakuna msambazaji mwingine.", "Aucun message.": "Hakuna ujumbe.", "Aucune livraison ce jour-là.": "Hakuna usambazaji siku hiyo.", "Brouillon enregistré": "Rasimu imehifadhiwa", "Brouillons": "Rasimu", "Ce sera un communiqué, affiché sur l'Accueil de tous.": "Hili litakuwa tangazo, litaonekana kwa wote.", "Changer de livreur": "Badilisha msambazaji", "Choisir": "Chagua", "Choisissez au moins un destinataire.": "Chagua angalau mpokeaji mmoja.", "Commandes livrées ce jour-là. Une vente à crédit compte le jour de la livraison.": "Maagizo yaliyofikishwa siku hiyo. Mauzo ya deni yanahesabiwa siku ya usambazaji.", "Communiqués": "Matangazo", "De": "Kutoka", "Destinataires": "Wapokeaji", "Enregistrer en brouillon": "Hifadhi kama rasimu", "Envoi du fichier…": "Faili inatumwa…", "Envoyer": "Tuma", "Envoyés": "Zilizotumwa", "Fichier ajouté": "Faili imeongezwa", "Fichier trop gros (5 Mo au maximum).": "Faili ni kubwa mno (mwisho 5 MB).", "Frais de livraison": "Gharama ya usambazaji", "Joindre un fichier": "Ambatisha faili", "Le fichier n'a pas pu être envoyé. Vérifiez la connexion.": "Faili haikutumwa. Angalia mtandao.", "Le fichier n'a pas pu être téléchargé.": "Faili haikupakuliwa.", "Les messages sont effacés automatiquement après": "Ujumbe unafutwa wenyewe baada ya", "Livreur actuel": "Msambazaji wa sasa", "Livreur changé": "Msambazaji amebadilishwa", "Message": "Ujumbe", "Message envoyé": "Ujumbe umetumwa", "Message mis à la corbeille.": "Ujumbe umewekwa kwenye pipa.", "Messagerie": "Ujumbe", "Nouveau livreur": "Msambazaji mpya", "Nouveau message": "Ujumbe mpya", "Par produit": "Kwa bidhaa", "Payé": "Imelipwa", "Possible tant que la commande n'est pas marquée « Livrée ».": "Inawezekana mpaka agizo liwekwe « Limefikishwa ».", "Recettes par produit": "Mapato kwa bidhaa", "Reçus": "Zilizopokelewa", "Répondre": "Jibu", "Situation": "Hali", "Total des ventes du jour": "Jumla ya mauzo ya siku", "Toute l'équipe": "Timu nzima", "Transférer": "Sambaza", "Téléchargement…": "Inapakuliwa…", "Vous": "Wewe", "nouveau(x) message(s)": "ujumbe mpya", "À": "Kwa", "Écrivez un message ou joignez un fichier.": "Andika ujumbe au ambatisha faili."}, "ln": {"(sans objet)": "(eza na moto te)", "5 pièces jointes au maximum.": "Kaka biloko 5.", "Aucun autre livreur actif.": "Mokumbi mosusu azali te.", "Aucun message.": "Nsango eza te.", "Aucune livraison ce jour-là.": "Eloko ekumbamaki te mokolo wana.", "Brouillon enregistré": "Brouillon ebombami", "Brouillons": "Brouillons", "Ce sera un communiqué, affiché sur l'Accueil de tous.": "Ekozala liyebisi, bato nyonso bakomona yango.", "Changer de livreur": "Kobongola mokumbi", "Choisir": "Kopona", "Choisissez au moins un destinataire.": "Pona ata moto moko.", "Commandes livrées ce jour-là. Une vente à crédit compte le jour de la livraison.": "Bacommande ekumbami mokolo wana. Koteka na nyongo etangami mokolo ya kokumba.", "Communiqués": "Mayebisi", "De": "Euti na", "Destinataires": "Bato bakozwa", "Enregistrer en brouillon": "Bomba lokola brouillon", "Envoi du fichier…": "Fichier ezokende…", "Envoyer": "Tinda", "Envoyés": "Etindami", "Fichier ajouté": "Fichier ebakisami", "Fichier trop gros (5 Mo au maximum).": "Fichier eleki monene (5 MB kaka).", "Frais de livraison": "Mbongo ya kokumba", "Joindre un fichier": "Bakisa fichier", "Le fichier n'a pas pu être envoyé. Vérifiez la connexion.": "Fichier ekendeki te. Tala connexion.", "Le fichier n'a pas pu être téléchargé.": "Fichier ezwami te.", "Les messages sont effacés automatiquement après": "Bansango elimwaka yango moko nsima ya", "Livreur actuel": "Mokumbi ya lelo", "Livreur changé": "Mokumbi abongwani", "Message": "Nsango", "Message envoyé": "Nsango etindami", "Message mis à la corbeille.": "Nsango etiami na poubelle.", "Messagerie": "Bansango", "Nouveau livreur": "Mokumbi ya sika", "Nouveau message": "Nsango ya sika", "Par produit": "Na produit", "Payé": "Efutami", "Possible tant que la commande n'est pas marquée « Livrée ».": "Ekoki kino commande ekotyama « Ekumbami ».", "Recettes par produit": "Mbongo na produit", "Reçus": "Ezwami", "Répondre": "Zongisa", "Situation": "Ezaleli", "Total des ventes du jour": "Mbongo nyonso ya mokolo", "Toute l'équipe": "Équipe mobimba", "Transférer": "Tindela mosusu", "Téléchargement…": "Ezokita…", "Vous": "Yo", "nouveau(x) message(s)": "nsango ya sika", "À": "Epai ya", "Écrivez un message ou joignez un fichier.": "Koma nsango to bakisa fichier."}, "sb": {"(sans objet)": "(bila kichwa)", "5 pièces jointes au maximum.": "Viambatisho 5 tu.", "Aucun autre livreur actif.": "Hakuna msambazaji mwingine.", "Aucun message.": "Hakuna ujumbe.", "Aucune livraison ce jour-là.": "Hakuna usambazaji siku hiyo.", "Brouillon enregistré": "Rasimu imehifadhiwa", "Brouillons": "Rasimu", "Ce sera un communiqué, affiché sur l'Accueil de tous.": "Hili litakuwa tangazo, litaonekana kwa wote.", "Changer de livreur": "Badilisha msambazaji", "Choisir": "Chagua", "Choisissez au moins un destinataire.": "Chagua angalau mpokeaji mmoja.", "Commandes livrées ce jour-là. Une vente à crédit compte le jour de la livraison.": "Maagizo yaliyofikishwa siku hiyo. Mauzo ya deni yanahesabiwa siku ya usambazaji.", "Communiqués": "Matangazo", "De": "Kutoka", "Destinataires": "Wapokeaji", "Enregistrer en brouillon": "Hifadhi kama rasimu", "Envoi du fichier…": "Faili inatumwa…", "Envoyer": "Tuma", "Envoyés": "Zilizotumwa", "Fichier ajouté": "Faili imeongezwa", "Fichier trop gros (5 Mo au maximum).": "Faili ni kubwa mno (mwisho 5 MB).", "Frais de livraison": "Gharama ya usambazaji", "Joindre un fichier": "Ambatisha faili", "Le fichier n'a pas pu être envoyé. Vérifiez la connexion.": "Faili haikutumwa. Angalia mtandao.", "Le fichier n'a pas pu être téléchargé.": "Faili haikupakuliwa.", "Les messages sont effacés automatiquement après": "Ujumbe unafutwa wenyewe baada ya", "Livreur actuel": "Msambazaji wa sasa", "Livreur changé": "Msambazaji amebadilishwa", "Message": "Ujumbe", "Message envoyé": "Ujumbe umetumwa", "Message mis à la corbeille.": "Ujumbe umewekwa kwenye pipa.", "Messagerie": "Ujumbe", "Nouveau livreur": "Msambazaji mpya", "Nouveau message": "Ujumbe mpya", "Par produit": "Kwa bidhaa", "Payé": "Imelipwa", "Possible tant que la commande n'est pas marquée « Livrée ».": "Inawezekana mpaka agizo liwekwe « Limefikishwa ».", "Recettes par produit": "Mapato kwa bidhaa", "Reçus": "Zilizopokelewa", "Répondre": "Jibu", "Situation": "Hali", "Total des ventes du jour": "Jumla ya mauzo ya siku", "Toute l'équipe": "Timu nzima", "Transférer": "Sambaza", "Téléchargement…": "Inapakuliwa…", "Vous": "Wewe", "nouveau(x) message(s)": "ujumbe mpya", "À": "Kwa", "Écrivez un message ou joignez un fichier.": "Andika ujumbe au ambatisha faili."}}; Object.keys(X).forEach(l => { LANG[l] = Object.assign(LANG[l] || {}, X[l]); });})();
 const LANGS = [["fr", "Français"], ["en", "English"], ["sw", "Kiswahili"], ["ln", "Lingala"], ["sb", "Swahili du Congo"]];
 const LOC = {fr: "fr-FR", en: "en-GB", sw: "sw", ln: "fr-FR", sb: "sw"};
 const t = s => ((LANG[S.lang] || {})[s]) || s;
@@ -1470,7 +1471,7 @@ const S = {
   dper: 30, jday: new Date().toLocaleDateString("sv-SE", {timeZone: "Africa/Lubumbashi"}), jfin: {deps: [], mvts: [], rgs: []}, msub: "calc", mjours: 30, mar: [], lots: [], couts: {}, ce: {}, calc: {libelle: "", cout: "", devise: "USD", taux: "", poids: "", pv: "", cible: "30", pid: ""}, taux_in: "", colisR: [], cn: {}, fsub: null, fin: {}, mv: {compte: "Cash", sens: "Entrée", motif: "", montant: ""}, dp: null, rg: null
 };
 S.dp = null;
-const APP_VERSION = "2.4", APP_DATE = "08/12/2026";
+const APP_VERSION = "2.5", APP_DATE = "28/12/2026";
 const verLine = () => `<p class="ver" style="text-align:center;color:var(--muted);font-size:12.5px;margin:14px 0 0">${t("Version")} ${APP_VERSION} · ${APP_DATE}</p>`;
 const roles = () => S.prof ? [S.prof.role].concat(S.prof.roles_extra || []) : [];
 // Le responsable d'exploitation a tous les droits du directeur, sauf ceux réservés au directeur seul (Équipe)
@@ -1592,7 +1593,7 @@ async function signUp(nom, email, pw, code) {
 }
 function signOut() {
   try { pushOff().catch(() => {}); } catch (_) {}
-  S.sess = null; S.prof = null; S.cmds = []; S.seen = null; S.team = []; S.lignes = {}; try { idb.clear(); } catch (_) {} ls.del("chg_sess"); ["prof","cmds","prod","cli","tar","par"].forEach(k => ls.del("chg_c_"+k)); S.authView = "login"; S.authMsg = null; S.tab = "cmd"; S.detail = null; render();
+  S.sess = null; S.prof = null; S.msgs = []; S.membres = null; S.msgSeen = null; S.mw = null; S.mview = null; S.rp = null; pjMenageFait = false; S.cmds = []; S.seen = null; S.team = []; S.lignes = {}; try { idb.clear(); } catch (_) {} ls.del("chg_sess"); ["prof","cmds","prod","cli","tar","par"].forEach(k => ls.del("chg_c_"+k)); S.authView = "login"; S.authMsg = null; S.tab = "cmd"; S.detail = null; render();
 }
 async function loadProfile() {
   const uid = S.sess.uid || JSON.parse(atob(S.sess.access_token.split(".")[1].replace(/-/g, "+").replace(/_/g, "/"))).sub;
@@ -1658,6 +1659,7 @@ async function loadAll() {
   if (has("directeur", "marketing")) jobs.push(loadMk().catch(() => {}));
   if (has("directeur", "veterinaire")) jobs.push(loadBet().catch(() => {}));
   jobs.push(loadEv().catch(() => {}));
+  jobs.push(loadMsg(true).catch(() => {}));
   if (canProd()) jobs.push(loadProd().catch(() => {}));
   if (has("directeur","comptable")) jobs.push(loadMar().catch(() => {}));
   if (has("directeur", "comptable", "stock")) { S.fsub = finSubs()[0][0]; S.dp = newDp(); jobs.push(loadFin().catch(() => {})); }
@@ -1877,10 +1879,10 @@ function todoCount() {
 function badgeFor(k) { const n = k === "team" ? pendingCount() : k === "cmd" ? todoCount() : 0; return n ? `<span class="bdg" data-bdg="${k}">${n}</span>` : ""; }
 function vShell() {
   const nav = navItems();
-  if (S.tab !== "queue" && !nav.some(x => x[0] === S.tab)) S.tab = nav[0][0];
+  if (S.tab !== "queue" && S.tab !== "msg" && !nav.some(x => x[0] === S.tab)) S.tab = nav[0][0];
   const nq = mineQ().length, nf = S.qfail.length, off = !S.online || nq || nf;
   const top = `<header class="top"><img src="logo.webp" alt=""><div class="t"><b>Charituri</b><span>${e(S.prof.nom)} · ${e(roles().map(r => rl(r)).join(", "))}</span></div>
-    ${evChip()}${off ? `<button type="button" class="chip off" data-a="tab" data-k="queue">${nf ? "⚠ " + t("À vérifier") + " · " + nf : !S.online ? t("Hors ligne") + (nq ? " · " + nq : "") : t("Envoi en cours") + " · " + nq}</button>` : ""}</header>`;
+    ${evChip()}<button type="button" class="chip" data-a="msgopen" aria-label="${t("Messagerie")}" style="font-size:18px">💬${unread().length ? `<span class="bdg" style="position:static">${unread().length}</span>` : ""}</button>${off ? `<button type="button" class="chip off" data-a="tab" data-k="queue">${nf ? "⚠ " + t("À vérifier") + " · " + nf : !S.online ? t("Hors ligne") + (nq ? " · " + nq : "") : t("Envoi en cours") + " · " + nq}</button>` : ""}</header>`;
   const nv = `<nav class="nav" aria-label="Menu">${nav.map(x => `<button data-a="tab" data-k="${x[0]}" ${S.tab === x[0] && !(S.detail && x[0] === "cmd") ? 'aria-current="page"' : S.tab === x[0] ? 'aria-current="page"' : ""}><span class="i">${x[1]}</span>${t(x[2])}${badgeFor(x[0])}</button>`).join("")}</nav>`;
   let main = "";
   if (S.tab === "cmd") main = S.detail ? vDetail() : (canSeeCmd() ? vCmd() : vStock());
@@ -1898,6 +1900,7 @@ function vShell() {
   else if (S.tab === "jour") main = vJour();
   else if (S.tab === "new") main = vNew();
   else if (S.tab === "team") main = vTeam();
+  else if (S.tab === "msg") main = vMsg();
   else if (S.tab === "queue") main = vQueue();
   else main = vMe();
   const bar = !S.online ? `<div class="offbar">📴 ${t("Pas de réseau : vous pouvez continuer à travailler. Tout sera envoyé automatiquement au retour de la connexion.")}</div>` : nq ? `<div class="offbar sync">⏳ ${t("Envoi en cours")} · ${nq}</div>` : "";
@@ -2034,7 +2037,7 @@ function vDetail() {
     else claim = `<div class="card"><div class="msg ${locked ? "warn" : ""}">🔒 ${other ? t("Pris en charge par") + " <b>" + e(c.pris_par_nom || "—") + "</b>" : t("Pris en charge par vous")}${c.pris_at ? " · " + e(fmtD(c.pris_at)) : ""}${locked ? "<br>" + t("Vous ne pouvez pas la traiter : elle est déjà prise en charge.") : ""}</div>${(!other || chef) ? `<button class="btn" data-a="release">${t("Libérer la commande")}</button>` : ""}</div>`;
   }
   acts = claim + acts;
-  if (mgr && c.statut === "Reçue" && !locked) acts += `<div class="card"><button class="btn" data-a="ceopen">✏️ ${t("Modifier la commande")}</button></div>`;
+  if (mgr && open && !locked) acts += `<div class="card"><button class="btn" data-a="ceopen">✏️ ${t("Modifier la commande")}</button></div>`;
   if (mgr && open && !locked && ["Reçue", "En préparation", "Prête"].includes(c.statut)) acts += `<div class="card"><b>${t("Remise au client")}</b><div class="seg" role="group"><button data-a="remise" data-r="0" aria-pressed="${!c.retrait}">${t("Avec frais de livraison")}</button><button data-a="remise" data-r="1" aria-pressed="${!!c.retrait}">${t("Sans frais : le client vient lui-même")}</button></div>${c.retrait ? `<small>${t("Retrait par le client : aucun frais de livraison. Le ticket le mentionnera.")}</small>` : ""}</div>`;
   if (has("directeur","exploitation")) {
     acts += `<div class="card">${S.trashAsk === c.id ? `<div class="msg warn">${t("La commande ira dans la corbeille : vous pourrez la restaurer.")}</div><div class="acts"><button class="btn bad" data-a="trashok">${t("Confirmer : mettre à la corbeille")}</button><button class="btn" data-a="trashno">${t("Non, garder")}</button></div>` : `<button class="btn" data-a="trashask">🗑 ${t("Mettre à la corbeille")}</button>`}</div>`;
@@ -2048,6 +2051,7 @@ function vDetail() {
   if (mgr && open && !locked && c.statut === "Prête") acts += c.transmis_stock
     ? `<div class="card"><div class="msg">📦 ${t("Transmise au Stock : le service du Stock choisira le livreur.")}</div><button class="btn" data-a="trstock" data-o="0">${t("Reprendre la commande (annuler la transmission)")}</button></div>`
     : `<div class="card"><button class="btn" data-a="trstock" data-o="1">📦 ${t("Transmettre au Stock")}</button></div>`;
+  acts += livCard(c, mgr, locked);
   if (btns.length) acts += `<div class="card"><div class="acts" style="align-items:end">${btns.join("")}</div></div>`;
   if (mgr && open && c.frais_livraison == null) acts += `<div class="card"><div class="msg warn">${t("Frais de livraison à confirmer (poids hors barème).")}</div><div class="field"><label for="fr">${t("Frais de livraison (FC)")}</label><input id="fr" inputmode="numeric" data-m="fraisIn" value="${e(S.fraisIn)}"></div><button class="btn pri" data-a="frais">${t("Enregistrer les frais")}</button></div>`;
   let enc = "";
@@ -2434,7 +2438,7 @@ function vHome() {
   if (has("caissier") && !has("directeur", "comptable") && (S.cc || []).length) al += hmAl("ok", "💵", t("En caisse (espèces) :") + " " + fc(csum(S.cc, ["Cash"], "ouverture")), t("Voir la situation du jour"), "caisse");
   if (has("directeur", "veterinaire")) { const mm = (S.sa || []).reduce((x, r) => x + Number(r.malades || 0), 0); if (mm) al += hmAl("red", "🩺", mm + " " + pl(mm, "animal malade", "animaux malades"), t("Voir le bétail"), "bet"); }
   const w = (S.ev || []).filter(a => a.statut === "À venir" && evDiff(a.date_evt) >= 0 && evDiff(a.date_evt) <= 7).sort((a, b) => a.date_evt < b.date_evt ? -1 : 1);
-  let h = `<div class="h"><h2>${t("Bonjour")} ${e(first)} 👋</h2><p style="text-transform:capitalize">${e(fdate(td))}</p></div><h3>${t("À ne pas oublier")}</h3>` + (al || `<div class="card mem"><small>${t("Rien d'urgent pour le moment.")} 👍</small></div>`);
+  let h = `<div class="h"><h2>${t("Bonjour")} ${e(first)} 👋</h2><p style="text-transform:capitalize">${e(fdate(td))}</p></div>` + homeAnn() + `<h3>${t("À ne pas oublier")}</h3>` + (al || `<div class="card mem"><small>${t("Rien d'urgent pour le moment.")} 👍</small></div>`);
   if (kp.length) h += `<h3>${t("Commandes")}</h3><div class="hm-g">${kp.map(x => `<button type="button" class="hm-k${x[3] ? " hot" : ""}" data-a="tab" data-k="${x[2]}"><span class="n">${x[1]}</span><br><small>${x[0]}</small></button>`).join("")}</div>`;
   h += `<h3>${t("Cette semaine")}</h3>` + (w.length ? w.map(a => `<button type="button" class="hm-al" data-a="tab" data-k="ev"><span class="ic">🗓️</span><span><b>${e(a.client)} <span class="pill">${evWhen(a.date_evt)}</span></b><small>${t(a.type_evt)} · ${e(fdate(a.date_evt))}${a.heure ? " · " + e(a.heure) : ""}</small></span><span class="go">›</span></button>`).join("") + (has("directeur", "commercial", "boucher", "stock", "reception", "marketing") ? evSummary() : "") : `<div class="card mem"><small>${t("Aucun événement dans les 7 prochains jours.")}</small></div>`);
   const sc = [];
@@ -2581,7 +2585,7 @@ function vTrans() {
   const L = S.cmds.filter(c => c.transmis_stock && c.statut === "Prête");
   return `<div class="h"><h2>${t("À livrer")}</h2><p>${t("Commandes transmises par la Réception : choisissez le livreur.")}</p></div>` + (L.length
     ? `<div class="list">${L.map(c => `<div class="card mem" data-a="open" data-id="${c.id}" style="cursor:pointer"><b>#${c.id} · ${e(c.client_nom)}</b><br><small>${e(c.adresse || "")}${c.poids_kg > 0 ? " · " + Number(c.poids_kg).toLocaleString("fr-FR") + " kg" : ""}</small></div>`).join("")}</div>`
-    : `<div class="empty">${t("Aucune commande transmise pour le moment.")}</div>`);
+    : `<div class="empty">${t("Aucune commande transmise pour le moment.")}</div>`) + `<h3>${t("En livraison")}</h3><div class="list">${S.cmds.filter(c => c.statut === "En livraison").map(c => `<div class="card mem" data-a="open" data-id="${c.id}" style="cursor:pointer"><b>#${c.id} · ${e(c.client_nom)}</b><br><small>🛵 ${e(c.livreur_nom || "")}</small></div>`).join("")}</div>`;
 }
 
 /* ================= Modifier une commande « Reçue » ================= */
@@ -2595,7 +2599,7 @@ function vCmdEdit(c) {
       <div class="field pp"><label>${t("Prix unitaire")}</label><input inputmode="numeric" data-m="ce.lines.${i}.prix" value="${e(l.prix)}"></div>
       <button type="button" class="btn sm" data-a="cerm" data-i="${i}" aria-label="${t("Retirer")}" ${X.lines.length < 2 ? "disabled" : ""}>✕</button></div>`; }).join("");
   return `<div class="acts"><button class="btn" data-a="ceclose">← ${t("Annuler les modifications")}</button></div>
-  <div class="h"><h2>${t("Modifier la commande")} #${c.id}</h2><p>${t("Possible tant que la commande est « Reçue ».")}</p></div>
+  <div class="h"><h2>${t("Modifier la commande")} #${c.id}</h2><p>${t("Possible tant que la commande n'est pas marquée « Livrée ».")}</p></div>
   <div class="card">${fld("Client", "ce.nom", X.nom)}${fld("Téléphone", "ce.tel", X.tel)}${fld("Adresse de livraison", "ce.adr", X.adr)}</div>
   <div class="card"><b>${t("Produits")}</b><div class="lines">${lines}</div><button type="button" class="btn" data-a="ceadd">+ ${t("Ajouter un produit")}</button>
     <div class="sum"><div class="t"><span>${t("Total produits")}</span><span class="num" id="cetot">${fc(ceTot())}</span></div></div><small>${t("Les frais de livraison sont recalculés selon le poids, sauf s'ils ont été fixés à la main.")}</small></div>
@@ -2648,7 +2652,7 @@ function vCaisseBody() {
   if (W) h += `<div class="card mem"><b>${t("Autre mouvement de caisse")}</b><small>${t("Les ventes encaissées, règlements et dépenses sont déjà comptés automatiquement.")}</small><small>${t("Date")} : ${e(fdate(d))} — ${t("choisissez le jour plus haut pour ajouter une opération oubliée. En dollars : converti en francs au taux de ce jour.")}</small><div class="two">${sel("Compte", "mv.compte", S.mv.compte, COMPTES)}${sel("Sens", "mv.sens", S.mv.sens, ["Entrée", "Sortie"])}</div>${fld("Motif", "mv.motif", S.mv.motif)}<div class="two">${fld("Montant", "mv.montant", S.mv.montant, {im: "numeric"})}${sel("Devise", "mv.devise", S.mv.devise || "FC", ["FC", "USD"])}</div><button class="btn pri" data-a="mvadd">${t("Enregistrer")}</button></div>`;
   return h + `<h3>${t("Mouvements du jour")}</h3>` + cList(d);
 }
-function vCaisseScreen() { return `<div class="h"><h2>${t("Caisse")}</h2></div>` + vCaisseBody(); }
+function vCaisseScreen() { const rp = S.csub === "rp"; return `<div class="h"><h2>${t("Caisse")}</h2></div><div class="seg" role="group"><button data-a="rpsub" data-k="cj" aria-pressed="${!rp}">${t("Situation")}</button><button data-a="rpsub" data-k="rp" aria-pressed="${rp}">${t("Par produit")}</button></div>` + (rp ? vRP() : vCaisseBody()); }
 function caisseReport() {
   const d = S.cj || todayK(), accs = caisseAccs(), r = rateOf(d), U = n => r ? Math.round(n / r * 100) / 100 : "";
   const op = csum(S.cs, accs, "ouverture"), i = csum(S.cs, accs, "entrees"), o = csum(S.cs, accs, "sorties"), cur = csum(S.cc, accs, "ouverture");
@@ -3025,10 +3029,11 @@ function vJour() {
 /* ================= Finances ================= */
 const DEP_CATS = ["Achat de marchandises", "Carburant", "Salaires", "Loyer", "Transport", "Électricité / Eau", "Communication", "Entretien", "Emballages", "Autres"];
 const COMPTES = ["Cash", "Mobile Money", "Banque"];
-const finSubs = () => has("directeur", "comptable") ? [["caisse", "Caisse"], ["dep", "Dépenses"], ["imp", "Impayés"], ["ventes", "Ventes"]] : [["dep", "Achats"]];
+const finSubs = () => has("directeur", "comptable") ? [["caisse", "Caisse"], ["rp", "Par produit"], ["dep", "Dépenses"], ["imp", "Impayés"], ["ventes", "Ventes"]] : [["dep", "Achats"]];
 async function loadFin() {
   const sub = S.fsub, F = S.fin;
   if (sub === "caisse") await loadCaisse();
+  else if (sub === "rp") await loadRP();
   else if (sub === "dep") F.deps = await rest("depenses?select=*&order=date_depense.desc,id.desc&limit=100");
   else if (sub === "imp") F.imp = await rest("v_impayes?select=*&order=reste_du.desc");
   else if (sub === "ventes") F.ventes = await rest("v_ventes_jours?select=*&order=jour.desc&limit=30");
@@ -3044,7 +3049,9 @@ function vFin() {
   const subs = finSubs(); if (!subs.some(x => x[0] === S.fsub)) S.fsub = subs[0][0];
   const F = S.fin, seg = `<div class="seg" role="group">${subs.map(x => `<button data-a="fsub" data-k="${x[0]}" aria-pressed="${S.fsub === x[0]}">${t(x[1])}</button>`).join("")}</div>`;
   let b = "";
-  if (S.fsub === "caisse") {
+  if (S.fsub === "rp") {
+    b = vRP();
+  } else if (S.fsub === "caisse") {
     b = vCaisseBody();
   } else if (S.fsub === "dep") {
     const stk = !has("directeur", "comptable"), cats = stk ? ["Achat de marchandises"] : DEP_CATS;
@@ -3135,6 +3142,39 @@ const A2 = {
         return {pid: p ? String(p.id) : "", nom: l.produit_nom, unite: l.unite, qty: String(l.quantite), prix: String(l.prix_unitaire)}; })};
     render(); window.scrollTo(0, 0);
   },
+  async chliv() {
+    const id = S.detail; if (!S.newLiv) return toast(t("Choisissez un livreur."));
+    await guard(async () => { await rpc("changer_livreur", {p_id: id, p_livreur: S.newLiv}); S.newLiv = ""; await loadCmd(); if (S.hist[id]) delete S.hist[id]; openDetail(id); toast(t("Livreur changé")); }); render();
+  },
+  async rpsub(d) { S.csub = d.k; render(); if (d.k === "rp") { await guard(loadRP); render(); } },
+  msgopen() { S.tab = "msg"; S.detail = null; S.mw = null; S.mview = null; S.mbox = "in"; render(); window.scrollTo(0, 0); },
+  mbox(d) { S.mbox = d.k; render(); },
+  async mview(d) {
+    const m = S.msgs.find(x => String(x.id) === d.id); if (!m) return; S.tab = "msg"; S.detail = null;
+    if (m.brouillon && !m.suppr) { S.mw = newMsg({id: m.id, all: m.pour === null, to: (m.pour || []).slice(), objet: m.objet, txt: m.texte, pj: (m.pj || []).slice()}); }
+    else { S.mw = null; S.mview = m.id; if (!m.lu && m.de !== S.prof.id) await guard(async () => { await rpc("marquer_lu", {p_id: m.id}); await loadMsg(true); }); }
+    render(); window.scrollTo(0, 0);
+  },
+  mback() { S.mview = null; render(); },
+  mnew() { S.mw = newMsg(); S.mview = null; render(); },
+  mclose() { S.mw = null; render(); },
+  mall(d) { S.mw.all = d.v === "1"; render(); },
+  mpick(d) { const i = S.mw.to.indexOf(d.id); if (i >= 0) S.mw.to.splice(i, 1); else S.mw.to.push(d.id); render(); },
+  mrep(d) { const m = S.msgs.find(x => String(x.id) === d.id); S.mview = null; S.mw = newMsg({to: [m.de], objet: /^Re : /.test(m.objet) ? m.objet : "Re : " + (m.objet || "")}); render(); window.scrollTo(0, 0); },
+  mfwd(d) { const m = S.msgs.find(x => String(x.id) === d.id); S.mview = null; S.mw = newMsg({objet: "Tr : " + (m.objet || ""), txt: m.texte, pj: (m.pj || []).slice()}); render(); window.scrollTo(0, 0); },
+  pjadd() { pjInput.click(); },
+  pjrm(d) { S.mw.pj.splice(+d.i, 1); render(); },
+  async pjget(d) { const p = S.msgs.find(x => String(x.id) === d.id).pj[+d.i]; toast(t("Téléchargement…")); try { const r = await pjFetch("/storage/v1/object/authenticated/pj/" + p.chemin, {method: "GET"}); if (!r.ok) throw new Error(); saveBlob(await r.blob(), p.nom); } catch (_) { toast(t("Le fichier n'a pas pu être téléchargé."), 5000); } },
+  async mtrash(d) { await guard(async () => { await rpc("jeter_message", {p_id: +d.id, p_oui: true}); S.mview = null; await loadMsg(true); toast(t("Message mis à la corbeille.")); }); render(); },
+  async mrestore(d) { await guard(async () => { await rpc("jeter_message", {p_id: +d.id, p_oui: false}); S.mview = null; await loadMsg(true); }); render(); },
+  async mpurge(d) { await guard(async () => { await rpc("purger_message", {p_id: +d.id}); S.mview = null; await loadMsg(true); }); render(); },
+  async msave() { const W = S.mw; await guard(async () => { await rpc("enregistrer_brouillon", {p_id: W.id, p_pour: W.all ? null : W.to, p_objet: W.objet, p_texte: W.txt, p_pj: W.pj}); S.mw = null; S.mbox = "draft"; await loadMsg(true); toast(t("Brouillon enregistré")); }); render(); },
+  async msend() {
+    const W = S.mw; if (!W.txt.trim() && !W.pj.length) return toast(t("Écrivez un message ou joignez un fichier.")); if (!W.all && !W.to.length) return toast(t("Choisissez au moins un destinataire."));
+    await guard(async () => { await rpc("envoyer_message", {p_id: W.id, p_pour: W.all ? null : W.to, p_objet: W.objet.trim(), p_texte: W.txt.trim(), p_pj: W.pj}); S.mw = null; S.mbox = "out"; await loadMsg(true); toast(t("Message envoyé")); }); render();
+  },
+  rpxls() { reportXlsx(repRP()); },
+  rppdf() { reportPrint(repRP()); },
   ceclose() { S.ce = null; render(); },
   ceadd() { S.ce.lines.push({pid: "", nom: "", unite: "", qty: "", prix: ""}); render(); },
   cerm(d) { S.ce.lines.splice(+d.i, 1); render(); },
@@ -3329,7 +3369,8 @@ document.addEventListener("input", ev => {
   if (/^ce\./.test(el.dataset.m) && $("#cetot")) $("#cetot").textContent = fc(ceTot());
 });
 document.addEventListener("change", ev => {
-  const el = ev.target; if (el && el.dataset && el.dataset.m === "jday") { S.jday = el.value || todayK(); guard(loadJour).then(render); return; }
+  const el = ev.target; if (el && el.dataset && el.dataset.m === "rpd") { S.rpd = el.value && el.value <= todayK() ? el.value : todayK(); render(); guard(loadRP).then(render); return; }
+  if (el && el.dataset && el.dataset.m === "jday") { S.jday = el.value || todayK(); guard(loadJour).then(render); return; }
   if (el && el.dataset && el.dataset.m === "cj") { S.cj = el.value && el.value <= todayK() ? el.value : todayK(); guard(loadCaisse).then(render); return; }
   if (!el.dataset || !el.dataset.m || el.tagName !== "SELECT") return;
   const m = el.dataset.m;
@@ -3452,10 +3493,114 @@ async function poll() {
     if (S.prof && S.prof.role === "en_attente") { await loadProfile(); if (isActive()) { await loadAll(); } render(); return; }
     if (canSeeCmd() || has("stock")) await loadCmd();
     if (has("directeur", "exploitation")) await loadTeam();
+    await loadMsg().catch(() => {});
     softRender();
   } catch (_) {} finally { S.polling = false; }
 }
 setInterval(() => { if (!document.hidden) poll(); }, 10000);
+
+/* ===== 2.5 : changement de livreur ===== */
+function livCard(c, mgr, locked) {
+  if (c.statut !== "En livraison" || !((mgr && !locked) || (has("stock") && !mgr))) return "";
+  const L = S.livreurs.filter(l => l.id !== c.livreur_id);
+  return `<div class="card"><b>🔁 ${t("Changer de livreur")}</b><small>${t("Livreur actuel")} : ${e(c.livreur_nom || "—")}</small>${L.length ? `<div class="field"><label>${t("Nouveau livreur")}</label><select data-m="newLiv"><option value="">${t("— Choisir —")}</option>${L.map(l => `<option value="${l.id}" ${S.newLiv === l.id ? "selected" : ""}>${e(l.nom)}</option>`).join("")}</select></div><button class="btn pri" data-a="chliv">${t("Changer de livreur")}</button>` : `<div class="msg">${t("Aucun autre livreur actif.")}</div>`}</div>`;
+}
+/* ===== 2.5 : recettes par produit ===== */
+const canRP = () => has("directeur", "comptable", "caissier");
+async function loadRP() {
+  const d = S.rpd || todayK();
+  S.rp = {d, r: await rpc("recettes_jour", {p_jour: d})};
+}
+function repRP() {
+  const R = S.rp || {d: todayK(), r: {produits: [], liv: 0}}, rows = R.r.produits.map(x => [x.n, Number(x.q), x.u, Number(x.m), Number(x.p), Number(x.c)]);
+  const prod = rows.reduce((s, x) => s + x[3], 0), liv = Number(R.r.liv);
+  return {titre: "Recettes par produit", sous: fdate(R.d), nom: "recettes-" + R.d, kpis: [["Produits", prod], ["Frais de livraison", liv], ["Total", prod + liv]], sections: [{titre: "Par produit", head: ["Produit", "Quantité", "Unité", "Ventes (FC)", "Payé", "À crédit"], rows, right: [1, 3, 4, 5]}]};
+}
+function vRP() {
+  const d = S.rpd || todayK(), R = S.rp && S.rp.d === d ? S.rp.r : null;
+  let h = `<div class="card mem">${fld("Choisir un jour", "rpd", d, {type: "date"})}<p class="cdt">${e(fdate(d))}</p><div class="acts"><button class="btn" data-a="rppdf">📄 PDF</button><button class="btn" data-a="rpxls">📊 Excel</button></div></div>`;
+  if (!R) return h + `<div class="empty">…</div>`;
+  const rows = R.produits, prod = rows.reduce((s, x) => s + Number(x.m), 0), liv = Number(R.liv), max = rows.length ? Number(rows[0].m) || 1 : 1;
+  const T = {p: Number(R.liv_p), c: Number(R.liv_c), a: Number(R.liv_a)}; rows.forEach(x => { T.p += Number(x.p); T.c += Number(x.c); T.a += Number(x.a); });
+  const det = x => [Number(x.p) ? t("Payé") + " " + fc(x.p) : "", Number(x.c) ? `<span style="color:var(--bad)">${t("À crédit")} ${fc(x.c)}</span>` : "", Number(x.a) ? t("À encaisser") + " " + fc(x.a) : ""].filter(Boolean).join(" · ");
+  h += `<div class="kpis"><div class="kpi"><small>${t("Total des ventes du jour")}</small><b>${fc(prod + liv)}</b></div></div>`;
+  h += rows.length ? `<div class="list">${rows.map((x, i) => `<div class="card mem"><div class="row"><div><b>${i + 1}. ${e(x.n)}</b><br><small>${Number(x.q).toLocaleString("fr-FR")} ${e(x.u)}</small></div><b class="num">${fc(x.m)}</b></div><div style="height:7px;border-radius:4px;background:var(--gold);width:${Math.max(3, Math.round(x.m / max * 100))}%"></div><small>${det(x)}</small></div>`).join("")}</div>` : `<div class="empty">${t("Aucune livraison ce jour-là.")}</div>`;
+  h += `<div class="card mem"><div class="sum"><div><span>${t("Produits")}</span><span class="num">${fc(prod)}</span></div><div><span>${t("Frais de livraison")}</span><span class="num">${fc(liv)}</span></div><div class="t"><span>${t("Total")}</span><span class="num">${fc(prod + liv)}</span></div></div><small>${det(T)}</small></div>`;
+  return h + `<small style="color:var(--muted)">${t("Commandes livrées ce jour-là. Une vente à crédit compte le jour de la livraison.")}</small>`;
+}
+/* ===== 2.5 : messagerie ===== */
+const MSG_JOURS = 90, PJ_MAX = 5 * 1024 * 1024;
+const BOXES = [["in", "Reçus"], ["out", "Envoyés"], ["draft", "Brouillons"], ["trash", "Corbeille"]];
+const unread = () => (S.msgs || []).filter(m => m.de !== S.prof.id && !m.lu && !m.suppr && !m.brouillon);
+const inBox = (m, b) => b === "trash" ? m.suppr : m.suppr ? false : b === "draft" ? m.brouillon : m.brouillon ? false : b === "out" ? m.de === S.prof.id : m.de !== S.prof.id;
+async function loadMsg(quiet) {
+  const before = S.msgSeen;
+  S.msgs = await rpc("mes_messages"); S.membres = await rpc("liste_membres");
+  if (!pjMenageFait) { pjMenageFait = true; pjMenage().catch(() => {}); }
+  const ids = unread().map(m => m.id), nw = ids.filter(i => !before || before.indexOf(i) < 0);
+  S.msgSeen = ids;
+  if (nw.length && !quiet) { ring(); toast("💬 " + nw.length + " " + t("nouveau(x) message(s)"), 4000); }
+}
+const nomDe = i => ((S.membres || []).find(x => x.id === i) || {}).nom || "—";
+const msgWho = m => m.pour === null ? t("Toute l'équipe") : m.pour.map(nomDe).join(", ") || "—";
+const taille = n => n > 1048576 ? (n / 1048576).toFixed(1) + " Mo" : Math.max(1, Math.round(n / 1024)) + " Ko";
+function msgRow(m) {
+  const mine = m.de === S.prof.id, neuf = !mine && !m.lu;
+  return `<button type="button" class="hm-al${m.annonce ? " gold" : ""}" data-a="mview" data-id="${m.id}"><span class="ic">${m.brouillon ? "📝" : m.annonce ? "📢" : neuf ? "✉️" : mine ? "📤" : "📨"}</span><span style="min-width:0;flex:1"><b style="${neuf ? "" : "font-weight:400"}">${mine ? t("À") + " : " + e(msgWho(m)) : e(m.de_nom)}</b><small style="display:block;${neuf ? "font-weight:700" : ""}">${e(m.objet || t("(sans objet)"))}${(m.pj || []).length ? " · 📎 " + m.pj.length : ""}</small><small style="display:block">${e(fmtD(m.created_at))}</small></span><span class="go">›</span></button>`;
+}
+function vMsgOne(m) {
+  const mine = m.de === S.prof.id;
+  return `<div class="acts"><button class="btn" data-a="mback">← ${t("Retour")}</button></div><div class="card mem"><b style="font-size:17px">${m.annonce ? "📢 " : ""}${e(m.objet || t("(sans objet)"))}</b><small>${t("De")} : ${e(mine ? t("Vous") : m.de_nom)}<br>${t("À")} : ${e(msgWho(m))}<br>${e(fmtD(m.created_at))}</small><div style="white-space:pre-wrap">${e(m.texte)}</div>${(m.pj || []).map((p, i) => `<button class="btn" data-a="pjget" data-id="${m.id}" data-i="${i}" style="justify-content:flex-start;text-align:left;white-space:normal;overflow-wrap:anywhere">📎 ${e(p.nom)} · ${taille(p.taille)} ⬇</button>`).join("")}</div>
+  <div class="acts">${m.suppr ? `<button class="btn" data-a="mrestore" data-id="${m.id}">↺ ${t("Restaurer")}</button><button class="btn bad" data-a="mpurge" data-id="${m.id}">${t("Supprimer définitivement")}</button>` : `${mine ? "" : `<button class="btn pri" data-a="mrep" data-id="${m.id}">↩ ${t("Répondre")}</button>`}<button class="btn" data-a="mfwd" data-id="${m.id}">↪ ${t("Transférer")}</button><button class="btn" data-a="mtrash" data-id="${m.id}">🗑 ${t("Corbeille")}</button>`}</div>`;
+}
+const newMsg = o => Object.assign({id: 0, all: false, to: [], objet: "", txt: "", pj: []}, o || {});
+function vMsg() {
+  const W = S.mw;
+  let h = `<div class="h"><h2>💬 ${t("Messagerie")}</h2></div>`;
+  if (W) {
+    h += `<div class="card"><b>${t("Destinataires")}</b><div class="seg" role="group"><button data-a="mall" data-v="1" aria-pressed="${W.all}">${t("Toute l'équipe")}</button><button data-a="mall" data-v="0" aria-pressed="${!W.all}">${t("Choisir")}</button></div>`;
+    if (!W.all) h += (S.membres || []).filter(x => x.id !== S.prof.id).map(x => `<button class="btn sm" data-a="mpick" data-id="${x.id}" aria-pressed="${W.to.indexOf(x.id) >= 0}" style="justify-content:flex-start">${W.to.indexOf(x.id) >= 0 ? "☑" : "☐"} ${e(x.nom)} · ${e(rl(x.role))}</button>`).join("");
+    if (W.all && has("directeur", "exploitation")) h += `<div class="msg">📢 ${t("Ce sera un communiqué, affiché sur l'Accueil de tous.")}</div>`;
+    h += fld("Objet", "mw.objet", W.objet) + `<div class="field"><label for="mtx">${t("Message")}</label><textarea id="mtx" data-m="mw.txt" rows="5">${e(W.txt)}</textarea></div>`;
+    h += W.pj.map((p, i) => `<div class="row"><small style="overflow-wrap:anywhere">📎 ${e(p.nom)} · ${taille(p.taille)}</small><button class="btn sm" data-a="pjrm" data-i="${i}">✕</button></div>`).join("");
+    return h + `<button class="btn" data-a="pjadd">📎 ${t("Joindre un fichier")}</button><button class="btn pri block" data-a="msend">${t("Envoyer")}</button><div class="acts"><button class="btn" data-a="msave">📝 ${t("Enregistrer en brouillon")}</button><button class="btn" data-a="mclose">${t("Annuler")}</button></div></div>`;
+  }
+  const one = S.mview && (S.msgs || []).find(m => m.id === S.mview);
+  if (one) return h + vMsgOne(one);
+  const b = S.mbox || "in", L = (S.msgs || []).filter(m => inBox(m, b));
+  return h + `<button class="btn pri block" data-a="mnew">✏️ ${t("Nouveau message")}</button><div class="seg" role="group">${BOXES.map(x => `<button data-a="mbox" data-k="${x[0]}" aria-pressed="${b === x[0]}">${t(x[1])}${x[0] === "in" && unread().length ? " (" + unread().length + ")" : ""}</button>`).join("")}</div>` + (L.length ? L.map(msgRow).join("") : `<div class="empty">${t("Aucun message.")}</div>`) + `<small style="color:var(--muted)">${t("Les messages sont effacés automatiquement après")} ${MSG_JOURS} ${t("jours")}.</small>`;
+}
+const homeAnn = () => { const L = unread().filter(m => m.annonce); return L.length ? `<h3>📢 ${t("Communiqués")}</h3>${L.map(msgRow).join("")}` : ""; };
+/* pièces jointes : le champ reste hors de l'écran redessiné */
+const pjInput = document.createElement("input");
+pjInput.type = "file"; pjInput.id = "pjfile"; pjInput.multiple = true; pjInput.hidden = true;
+pjInput.accept = ".pdf,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.txt,.csv,image/*";
+document.body.appendChild(pjInput);
+pjInput.onchange = async () => {
+  const files = [...pjInput.files]; pjInput.value = "";
+  for (const file of files) {
+    if (!S.mw) return;
+    if (S.mw.pj.length >= 5) return toast(t("5 pièces jointes au maximum."), 5000);
+    if (file.size > PJ_MAX) { toast(t("Fichier trop gros (5 Mo au maximum)."), 5000); continue; }
+    const W = S.mw; toast(t("Envoi du fichier…"), 20000);
+    try {
+      const ext = (file.name.match(/\.[A-Za-z0-9]{1,8}$/) || [""])[0], chemin = S.sess.uid + "/" + uuid() + ext;
+      const r = await pjFetch("/storage/v1/object/pj/" + chemin, {method: "POST", headers: {"Content-Type": file.type || "application/octet-stream"}, body: file});
+      if (!r.ok) throw new Error();
+      W.pj.push({nom: file.name, taille: file.size, type: file.type || "application/octet-stream", chemin}); toast(t("Fichier ajouté")); render();
+    } catch (_) { toast(t("Le fichier n'a pas pu être envoyé. Vérifiez la connexion."), 5000); }
+  }
+};
+let pjMenageFait = false;
+async function pjFetch(path, o) {
+  if (S.sess.expires_at - 60 < Date.now() / 1000) await refresh();
+  return fetch(SB_URL + path, Object.assign({}, o, {headers: Object.assign({apikey: SB_KEY, Authorization: "Bearer " + S.sess.access_token}, o.headers || {})}));
+}
+async function pjMenage() {
+  const L = await rpc("pj_a_effacer");
+  if (L && L.length) await pjFetch("/storage/v1/object/pj", {method: "DELETE", headers: {"Content-Type": "application/json"}, body: JSON.stringify({prefixes: L})});
+}
+
 
 (async function init() {
   applyTheme(); keepAwake();
